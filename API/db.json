@@ -1,0 +1,29 @@
+{
+    "posts": [
+    { 
+        "id": "1", 
+        "title": "Neymar é ruim!", 
+        "views": 100 
+    },
+    { 
+        "id": "2", 
+        "title": "Carnaval melhor época do ano!", 
+        "views": 200 
+    }
+  ],
+  "comments": [
+    { 
+        "id": "1", 
+        "text": "Você que é bom, ganhou oque?", 
+        "postId": "1" 
+    },
+    { 
+        "id": "2", 
+        "text": "Só perde para o São João!", 
+        "postId": "2" 
+    }
+  ],
+  "profile": {
+    "name": "lucasmachine"
+  }
+}
