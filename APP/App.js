@@ -3,7 +3,7 @@ import { StyleSheet, Text, View } from 'react-native';
 
 export default function App() {
 
-  fetch(`http://localhost:3000/posts`, {
+  fetch(`https://legendary-halibut-wr6xjrj966q2695-3000.app.github.dev/posts`, {
     method: 'GET',
     redirect: 'follow'
   })
@@ -11,7 +11,7 @@ export default function App() {
   .then(result => console.log(result))
   .catch(error => console.log('erro: ', error))
 
-  fetch(`http://localhost:3000/comments`, {
+  fetch(`https://legendary-halibut-wr6xjrj966q2695-3000.app.github.dev/comments`, {
     method: 'GET',
     redirect: 'follow'
   })
@@ -30,7 +30,7 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#616161',
+    backgroundColor: '#b4b4b4',
     alignItems: 'center',
     justifyContent: 'center',
   },
