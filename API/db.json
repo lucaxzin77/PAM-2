@@ -1,29 +1,10 @@
 {
-    "posts": [
-    { 
-        "id": "1", 
-        "title": "Neymar é ruim!", 
-        "views": 100 
-    },
-    { 
-        "id": "2", 
-        "title": "Carnaval melhor época do ano!", 
-        "views": 200 
+    "movies": [
+    {
+      "titulo": "Quarteto Fantástico: Primeiros Passos",
+      "data_lancamento": "2025-07-24",
+      "capa": "https://m.media-amazon.com/images/S/pv-target-images/b20ff56053e2b6c9c450b76434ee02c0d1e2e88565ea70838a386f83c3ccb31a.jpg",
+      "sinopse": "Um grupo de astronautas passa por uma tempestade cósmica durante seu voo experimental. Ao retornar à Terra, os tripulantes descobrem que possuem novas e bizarras habilidades. Reed Richards pode esticar seu corpo. Sua noiva, Susan Storm, ganha a habilidade de se tornar invisível. Seu irmão mais novo, Johnny Storm, adquiriu o poder de controlar o fogo e voar. Já o piloto Ben Grimm foi transformado em um monstro rochoso. Ao tentar compreender seus poderes, eles têm que lidar com novas ameaças."
     }
-  ],
-  "comments": [
-    { 
-        "id": "1", 
-        "text": "Você que é bom, ganhou oque?", 
-        "postId": "1" 
-    },
-    { 
-        "id": "2", 
-        "text": "Só perde para o São João!", 
-        "postId": "2" 
-    }
-  ],
-  "profile": {
-    "name": "lucasmachine"
-  }
+  ]
 }
