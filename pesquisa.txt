@@ -1,0 +1,8 @@
+react-native-screens
+serve para otimizar o desempenho e a gestão de memória de navegação em aplicativos React Native, utilizando os componentes nativos de tela do iOS (UIViewController) e Android (Fragment)
+
+axios: 
+é uma biblioteca JavaScript baseada em promises usada para facilitar a realização de requisições HTTP (como GET, POST, PUT, DELETE) no navegador ou no Node.js.
+
+React Navigation e @react-navigation/native-stack: 
+são bibliotecas com foco em gerenciar a navegação, o roteamento e a transição entre diferentes telas em aplicativos desenvolvidos com React Native (Android e iOS).
