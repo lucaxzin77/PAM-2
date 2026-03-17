@@ -1,10 +1,88 @@
 {
-    "movies": [
+  "filmes": [
     {
-      "titulo": "Quarteto Fantástico: Primeiros Passos",
-      "data_lancamento": "2025-07-24",
-      "capa": "https://m.media-amazon.com/images/S/pv-target-images/b20ff56053e2b6c9c450b76434ee02c0d1e2e88565ea70838a386f83c3ccb31a.jpg",
-      "sinopse": "Um grupo de astronautas passa por uma tempestade cósmica durante seu voo experimental. Ao retornar à Terra, os tripulantes descobrem que possuem novas e bizarras habilidades. Reed Richards pode esticar seu corpo. Sua noiva, Susan Storm, ganha a habilidade de se tornar invisível. Seu irmão mais novo, Johnny Storm, adquiriu o poder de controlar o fogo e voar. Já o piloto Ben Grimm foi transformado em um monstro rochoso. Ao tentar compreender seus poderes, eles têm que lidar com novas ameaças."
+      "id": 1,
+      "nome": "Titanic",
+      "img_capa": "https://upload.wikimedia.org/wikipedia/pt/2/22/Titanic_poster.jpg",
+      "ano": "1997",
+      "sinopse": "Um jovem artista pobre e uma jovem aristocrata se apaixonam a bordo do luxuoso navio RMS Titanic durante sua viagem inaugural. O romance é ameaçado pela tragédia iminente do naufrágio.",
+      "elenco": [
+        {
+          "id": 1,
+          "nome": "Leonardo DiCaprio",
+          "personagem": "Jack Dawson",
+          "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/46/Leonardo_DiCaprio_2014.jpg"
+        },
+        {
+          "id": 2,
+          "nome": "Kate Winslet",
+          "personagem": "Rose DeWitt Bukater",
+          "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Kate_Winslet_2018.jpg"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nome": "The Dark Knight",
+      "img_capa": "https://upload.wikimedia.org/wikipedia/pt/d/d1/The_Dark_Knight.jpg",
+      "ano": "2008",
+      "sinopse": "Batman enfrenta o Coringa, um criminoso caótico que ameaça mergulhar Gotham City na anarquia e testar os limites morais do herói.",
+      "elenco": [
+        {
+          "id": 1,
+          "nome": "Christian Bale",
+          "personagem": "Bruce Wayne / Batman",
+          "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Christian_Bale-7834.jpg"
+        },
+        {
+          "id": 2,
+          "nome": "Heath Ledger",
+          "personagem": "Coringa",
+          "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/75/Heath_Ledger.jpg"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nome": "Avengers: Endgame",
+      "img_capa": "https://upload.wikimedia.org/wikipedia/en/0/0d/Avengers_Endgame_poster.jpg",
+      "ano": "2019",
+      "sinopse": "Após os eventos devastadores de Vingadores: Guerra Infinita, os heróis restantes se unem para tentar reverter as ações de Thanos e restaurar o equilíbrio do universo.",
+      "elenco": [
+        {
+          "id": 1,
+          "nome": "Robert Downey Jr.",
+          "personagem": "Tony Stark / Homem de Ferro",
+          "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Robert_Downey_Jr_2014_Comic_Con.jpg"
+        },
+        {
+          "id": 2,
+          "nome": "Chris Evans",
+          "personagem": "Steve Rogers / Capitão América",
+          "imagem": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Chris_Evans_SDCC_2014.jpg"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nome": "Inception",
+      "img_capa": "https://upload.wikimedia.org/wikipedia/en/2/2e/Inception_%282010%29_theatrical_poster.jpg",
+      "ano": "2010",
+      "sinopse": "Um ladrão especializado em extrair segredos do subconsciente durante o sono é contratado para realizar uma tarefa inversa: plantar uma ideia na mente de um alvo.",
+      "elenco": [
+        {
+          "id": 1,
+          "nome": "Leonardo DiCaprio",
+          "personagem": "Dom Cobb",
+          "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/46/Leonardo_DiCaprio_2014.jpg"
+        },
+        {
+          "id": 2,
+          "nome": "Joseph Gordon-Levitt",
+          "personagem": "Arthur",
+          "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Joseph_Gordon-Levitt_SDCC_2012.jpg"
+        }
+      ]
     }
   ]
 }
