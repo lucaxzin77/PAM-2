@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { getMovies } from "../services/movieService.js";
 
-export const useMovies = async () => {
+export const useMovies = () => {
     const [movies, setMovies] = useState([]);
     const [loading, setLoading] = useState(true);
 

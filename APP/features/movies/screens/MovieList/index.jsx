@@ -25,9 +25,7 @@ export default function MovieList() {
                 <MovieCard 
                     movie={item}
                     onPress={()=>{
-                        navigation.navigate(ROUTES.MOVIE_DETAILS, {
-                            movie: item
-                        })
+                        navigation.navigate(ROUTES.MOVIE_DETAILS, { movie: item })
                     }}
                     width={"45vw"}
                 />
