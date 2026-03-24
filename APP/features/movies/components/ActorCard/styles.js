@@ -11,9 +11,10 @@ export const styles = StyleSheet.create({
         marginBottom: 8
     },
     photo: {
-        width: 100,
+        width: 125,
         height: 150,
-        marginBottom: 8
+        marginBottom: 8,
+        borderRadius: 8,
     },
     character: {
         fontSize: 14,

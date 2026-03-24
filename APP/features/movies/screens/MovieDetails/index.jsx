@@ -1,28 +1,38 @@
 import React from "react";
-import { View, Text, Image } from "react-native-web";
+import { View, Text, Image, FlatList, ScrollView } from "react-native-web";
 import ActorCard from "../../components/ActorCard";
 import { styles } from "./styles.js";
 
-export default function MovieDetails( { route } ) {
-    const { movie } = route.params; 
+export default function MovieDetails({ route }) {
+    const { movie } = route.params;
 
-    return ( 
-        <View style={styles.container}>
+    return (
+        <ScrollView contentContainerStyle={styles.container}>
             <Text style={styles.title}>{movie.nome}</Text>
             <Image source={{ uri: movie.img_capa }} style={styles.poster} />
+            <Text style={{fontWeight: '600', fontSize: 16, }}>Sinopse:</Text>
             <Text style={styles.synopsis}>{movie.sinopse}</Text>
 
             {movie.elenco ? (
                 <View>
-                    <Text style={styles.title}>Elenco:</Text>
-                    {movie.elenco.map((ator, index) => (
-                        <ActorCard  key={index} ator={ator} />
-                    ))}
+                    <Text style={[styles.title, {textAlign: 'center'}]}>Elenco</Text>
+                    <FlatList
+                        style={{ flex: 1 }}
+                        data={movie.elenco}
+                        keyExtractor={(item) => item.id.toString()}
+                        numColumns={2}
+                        columnWrapperStyle={{ justifyContent: 'space-around' }}
+                        renderItem={({ item }) => (
+                            <ActorCard
+                            ator={item}
+                            />
+                        )}
+                        />
                 </View>
             ) : (
                 <Text>Elenco não disponível</Text>
-             )
-            }
-        </View>
-     );
+            )
+        }
+        </ScrollView>
+    );
 }
