@@ -5,7 +5,7 @@ export const styles = StyleSheet.create({
         padding: 16,
         flexGrow: 1,
         justifyContent: 'center',
-        alignItems: 'center'
+        alignItems: 'center',
     },
     title: {
         fontSize: 24,
@@ -17,6 +17,7 @@ export const styles = StyleSheet.create({
         height: 300,
         marginBottom: 16,
         borderRadius: 8,
+        boxShadow: "0 5px 10px #000"
     },
     synopsis: {
         fontSize: 16,

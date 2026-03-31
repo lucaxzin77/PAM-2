@@ -3,13 +3,15 @@ import { View, Text, Image, FlatList, ScrollView } from "react-native-web";
 import ActorCard from "../../components/ActorCard";
 import { styles } from "./styles.js";
 
-export default function MovieDetails({ route }) {
-    const { movie } = route.params;
+export default function MovieDetails(prop) {
+    const { movie } = prop.route.params;
 
     return (
         <ScrollView contentContainerStyle={styles.container}>
             <Text style={styles.title}>{movie.nome}</Text>
-            <Image source={{ uri: movie.img_capa }} style={styles.poster} />
+            <View style={styles.poster} >
+                <Image source={{ uri: movie.img_capa }} style={styles.poster}/>
+            </View>
             <Text style={{fontWeight: '600', fontSize: 16, }}>Sinopse:</Text>
             <Text style={styles.synopsis}>{movie.sinopse}</Text>
 
