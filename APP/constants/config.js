@@ -1,1 +1,0 @@
-export const API_URL = "https://legendary-halibut-wr6xjrj966q2695-3000.app.github.dev";
