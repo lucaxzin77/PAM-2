@@ -5,7 +5,9 @@ export default StyleSheet.create({
         marginBottom: 16,
         backgroundColor: "#fff",
         borderRadius: 8,
-        padding: 8
+        padding: 8,
+        justifyContent: 'center',
+        alignItems: 'center',
     },
     image: {
          width: "100%",
@@ -15,7 +17,8 @@ export default StyleSheet.create({
     title: {
         fontSize: 18,
         fontWeight: 'bold',
-        paddingBlock: 8
+        paddingBlock: 6,
+        textAlign: 'center'
     },
     year: {
         fontSize: 16

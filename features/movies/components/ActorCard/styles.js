@@ -2,8 +2,9 @@ import { StyleSheet } from "react-native";
 
 export const styles = StyleSheet.create({
     container: {
-        padding: 16,
-        flex: 1
+        marginRight: 12,
+        width: 100,
+        marginLeft: 20
     },
     name: {
         fontSize: 18,
@@ -11,9 +12,8 @@ export const styles = StyleSheet.create({
         marginBottom: 8
     },
     photo: {
-        width: 125,
-        height: 150,
-        marginBottom: 8,
+        width: 120,
+        height: 140,
         borderRadius: 8,
     },
     character: {

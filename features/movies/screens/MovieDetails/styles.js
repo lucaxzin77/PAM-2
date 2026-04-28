@@ -4,8 +4,6 @@ export const styles = StyleSheet.create({
     container: {
         padding: 16,
         flexGrow: 1,
-        justifyContent: 'center',
-        alignItems: 'center',
     },
     title: {
         fontSize: 24,

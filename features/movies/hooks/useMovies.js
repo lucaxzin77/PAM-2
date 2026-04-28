@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { getMovies } from "../services/movieService.js";
+import { getElencoMovie, getMovies } from "../services/movieService.js";
 
 export const useMovies = () => {
     const [movies, setMovies] = useState([]);
@@ -26,3 +26,16 @@ export const useMovies = () => {
         refresh: fetchMovies
     };  
 };
+
+export const useCast = (movieId) => {
+    const [cast, setCast] = useState([]);
+
+    useEffect(()=>{
+        (async () => {
+            const data = await getElencoMovie(movieId);
+            setCast(data);
+        })();
+    }, [])
+
+    return {cast};
+}

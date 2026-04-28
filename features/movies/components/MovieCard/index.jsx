@@ -1,6 +1,7 @@
 import React from "react";
 import  { View, Text, Image, TouchableOpacity } from 'react-native';
 import styles from "./styles.js"
+import { dateFormatter } from "../../../../utils/dateFormatter.js";
 
 export default function MovieCard({movie, onPress, width}){
     return (
@@ -16,7 +17,7 @@ export default function MovieCard({movie, onPress, width}){
                 </Text>
 
                 <Text style={styles.year}> 
-                    {movie.release_date}
+                    {dateFormatter(movie.release_date)}
                 </Text>
 
             </View>
