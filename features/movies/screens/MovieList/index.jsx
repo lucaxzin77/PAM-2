@@ -1,5 +1,5 @@
 import React from "react";
-import { View, FlatList } from "react-native";
+import { View, FlatList, useWindowDimensions } from "react-native";
 import { useNavigation } from "@react-navigation/native";
 import { useMovies } from "../../hooks/useMovies";
 import MovieCard from "../../components/MovieCard";
@@ -9,6 +9,20 @@ import { ROUTES } from "../../../../constants/routes";
 export default function MovieList() {
   const { movies, loading } = useMovies();
   const navigation = useNavigation();
+  const { width } = useWindowDimensions();
+  let columns = 6;
+  let widthFlatL = "15vw";
+
+  if(width.toFixed(2) <= 425){
+    columns = 2;
+    widthFlatL = "45vw"
+  } else if (width.toFixed(2) <= 768){
+    columns = 4;
+    widthFlatL = "22vw"
+  } else{
+    columns = 6;
+    widthFlatL = "15vw";
+  }
 
   if (loading) {
     return <Loading />;
@@ -20,7 +34,8 @@ export default function MovieList() {
         style={{ flex: 1 }}
         data={movies}
         keyExtractor={(item) => item.id.toString()}
-        numColumns={2}
+        key={String(columns)}
+        numColumns={columns}
         columnWrapperStyle={{ justifyContent: "space-around" }}
         renderItem={({ item }) => (
           <MovieCard
@@ -28,7 +43,7 @@ export default function MovieList() {
             onPress={() =>
               navigation.navigate(ROUTES.MOVIE_DETAILS, {movie_id: item.id})
             }
-            width={"45vw"}
+            width={widthFlatL}
           />
         )}
       />

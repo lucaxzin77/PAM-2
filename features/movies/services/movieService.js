@@ -10,7 +10,7 @@ export async function getPopularMovies(page = 1) {
     id: movie.id,
     nome: movie.title,
     img_capa: `https://image.tmdb.org/t/p/w500${movie.poster_path}`,
-    data_lancamento: movie.release_date.split("-")[0],
+    data_lancamento: new Date(movie.release_date).toLocaleDateString("pt-BR"),
     sinopse: movie.overview,
     popularidade: movie.popularity,
   }));

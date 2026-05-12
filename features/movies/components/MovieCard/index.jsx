@@ -11,12 +11,16 @@ export default function MovieCard({ movie, onPress, width }) {
           source={{ uri: movie.img_capa }}
           style={styles.image}
         />
+        <View style={{display: "flex", alignItems: "center", justifyContent: "center", padding: 10 }}>
+
         <Text style={styles.title}>
           {movie.nome}
         </Text>
         <Text style={styles.year}>
-          {movie.ano}
+          {movie.data_lancamento}
         </Text>
+
+        </View>
 
       </View>
     </TouchableOpacity>
